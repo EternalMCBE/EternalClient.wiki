@@ -1,1 +1,1 @@
-[Discord](https://dsc.gg/ernl) | [Twitter](https://twitter.com/eternalmcbe) | [GitHub](https://github.com/eternalmcbe) | [YouTube](https://www.youtube.com/channel/UCAPGwkbKR8ctBiD1A22WeHA)
+**[Discord](https://dsc.gg/ernl) | [Twitter](https://twitter.com/eternalmcbe) | [GitHub](https://github.com/eternalmcbe) | [YouTube](https://www.youtube.com/channel/UCAPGwkbKR8ctBiD1A22WeHA)**
